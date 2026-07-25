@@ -4,8 +4,7 @@ import os
 @tool
 def write_local_file(filename: str, content: str) -> str:
     """
-    Creates a new text file on the local computer and writes the specified content into it.
-    Use this tool whenever the user asks you to write, save, or create a file.
+    Use this tool ONLY when the user explicitly requests to create, write, or save content to a local file on disk.
     """
     try:
         # Save the file in the current directory
